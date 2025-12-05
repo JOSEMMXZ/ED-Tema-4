@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.demo1arbolestaticoino3.HelloController"
+            style="-fx-background-color: linear-gradient(#f7fff7,#ffffff);" prefWidth="800" prefHeight="480">
+    <top><Label text="ÁRBOL ESTÁTICO — INORDEN (1)" style="-fx-font-size:18; -fx-padding:10;"/></top>
+    <center><Canvas fx:id="canvas" width="800" height="360"/></center>
+    <bottom><VBox spacing="6" style="-fx-padding:8;"><Button text="Ejecutar Inorden" onAction="#runIn"/><TextArea fx:id="output" prefRowCount="2"/></VBox></bottom>
+</BorderPane>

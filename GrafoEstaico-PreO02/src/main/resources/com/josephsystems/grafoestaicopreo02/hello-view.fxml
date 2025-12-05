@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.grafoestaicopreo02.HelloController" prefWidth="900" prefHeight="550" style="-fx-background-color: linear-gradient(#ffffff,#f0f8ff);">
+    <top><Label text="Grafo Dinámico — Añadir Nodos/Aristas" style="-fx-padding:10; -fx-font-size:16;"/></top>
+    <center><Canvas fx:id="canvas" width="900" height="420"/></center>
+    <right>
+        <VBox spacing="6" style="-fx-padding:10; -fx-pref-width:260;">
+            <Label text="Agregar Nodo"/><TextField fx:id="nodeField" promptText="Nombre nodo"/>
+            <Button text="Agregar" onAction="#addNode"/>
+            <Separator/>
+            <Label text="Agregar Arista"/><TextField fx:id="fromField" promptText="Desde"/><TextField fx:id="toField" promptText="Hasta"/>
+            <Button text="Agregar Arista" onAction="#addEdge"/>
+            <Separator/>
+            <Button text="Ejecutar DFS" onAction="#runDFS"/>
+            <TextArea fx:id="output" prefRowCount="4"/>
+        </VBox>
+    </right>
+</BorderPane>

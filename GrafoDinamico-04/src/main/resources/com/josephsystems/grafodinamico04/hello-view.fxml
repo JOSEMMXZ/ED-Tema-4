@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.canvas.*?>
+
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.josephsystems.grafodinamico04.HelloController"
+            style="-fx-background-color: linear-gradient(to bottom, #1e1e2e, #2a2a40);">
+
+    <top>
+        <HBox spacing="10" alignment="CENTER">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+
+            <TextField fx:id="nodoA" promptText="Nodo A" />
+            <TextField fx:id="nodoB" promptText="Nodo B" />
+            <Button text="Agregar Nodo" onAction="#agregarNodo" />
+            <Button text="Agregar Arista" onAction="#agregarArista" />
+            <Button text="DFS" onAction="#ejecutarDFS" />
+        </HBox>
+    </top>
+
+    <center>
+        <Canvas fx:id="canvas" width="600" height="400" />
+    </center>
+</BorderPane>

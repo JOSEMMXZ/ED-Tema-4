@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.arbolestaticopreo2.HelloController" style="-fx-background-color: linear-gradient(#fff,#e8f5ff);" prefWidth="800" prefHeight="480">
+    <top><Label text="Árbol Estático — Preorden (2)" style="-fx-font-size:18; -fx-padding:10;"/></top>
+    <center><Canvas fx:id="canvas" width="800" height="360"/></center>
+    <bottom>
+        <VBox spacing="6" style="-fx-padding:8;"><Button text="Ejecutar Preorden" onAction="#runPre"/><TextArea fx:id="output" prefRowCount="2"/></VBox>
+    </bottom>
+</BorderPane>

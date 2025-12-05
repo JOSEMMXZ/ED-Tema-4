@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+        <?import javafx.scene.layout.*?>
+        <?import javafx.scene.canvas.*?>
+        <?import javafx.scene.control.*?>
+
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.arbolestaticopreo.Controller.HelloController"
+            style="-fx-background-color: linear-gradient(to bottom, #d7e8ff, #ffffff);"
+            prefWidth="700" prefHeight="500">
+
+
+<top>
+    <Label text="ÁRBOL PREORDEN — Proyecto 1" style="-fx-font-size:22; -fx-padding:10;" />
+</top>
+
+
+<center>
+    <Canvas fx:id="canvas" width="600" height="350" />
+</center>
+
+
+<bottom>
+    <VBox spacing="8" style="-fx-padding:10;">
+        <Button text="Ejecutar Preorden" onAction="#ejecutar" />
+        <TextArea fx:id="output" prefRowCount="3" />
+    </VBox>
+</bottom>
+</BorderPane>

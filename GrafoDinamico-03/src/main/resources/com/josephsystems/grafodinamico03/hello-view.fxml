@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.canvas.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.josephsystems.grafodinamico03.HelloController"
+            prefWidth="850" prefHeight="500"
+            style="-fx-background-color: linear-gradient(to bottom right, #ffe4b5, #ffffff);">
+
+
+    <center>
+        <Canvas fx:id="canvas" width="600" height="350"
+                style="-fx-border-color:#444; -fx-border-width:1;" />
+    </center>
+
+
+    <right>
+        <VBox spacing="10" style="-fx-padding:10;">
+            <Label text="Agregar Nodo" style="-fx-font-weight:bold;" />
+            <TextField fx:id="nodoInput" promptText="Nodo" />
+            <Button text="Agregar" onAction="#agregarNodo" />
+
+
+            <Label text="Agregar Arista" style="-fx-font-weight:bold;" />
+            <TextField fx:id="origenInput" promptText="Origen" />
+            <TextField fx:id="destinoInput" promptText="Destino" />
+            <Button text="Agregar Arista" onAction="#agregarArista" />
+
+
+            <Label text="BFS desde:" />
+            <TextField fx:id="inicioBFS" promptText="Nodo inicio" />
+            <Button text="Ejecutar BFS" onAction="#ejecutarBFS" />
+
+
+            <Label text="Salida:" />
+            <TextArea fx:id="output" prefRowCount="6" />
+        </VBox>
+    </right>
+</BorderPane>

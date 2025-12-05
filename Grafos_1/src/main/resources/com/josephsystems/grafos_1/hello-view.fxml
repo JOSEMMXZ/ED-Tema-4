@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.canvas.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.josephsystems.grafos_1.Controller.GraphController">
+
+    <top>
+        <ToolBar>
+            <Button text="Limpiar Grafo" fx:id="btnClear"/>
+            <Label text="  Haz clic en el panel para agregar nodos.  " />
+            <Label text="  Da clic en dos nodos para conectarlos.  " />
+        </ToolBar>
+    </top>
+
+    <center>
+        <Pane fx:id="paneGraph" style="-fx-background-color: #1e1e1e;">
+        </Pane>
+    </center>
+
+</BorderPane>
